@@ -1,0 +1,9 @@
+project_id,name,category,goal_amount,deadline,current_amount
+20000001,Smart Home Sensors,Tech,30000.0,2026-01-01,15620.0
+20000002,Art Book Collection,Art,15000.0,2025-12-15,4000.0
+20000003,Indie Game Development,Tech,50000.0,2026-03-01,12000.0
+20000004,Organic Skincare Line,Beauty,20000.0,2025-11-30,5000.0
+20000005,Music Album Release,Music,10000.0,2025-10-15,7000.0
+20000006,Photography Exhibition,Art,8000.0,2025-12-01,2000.0
+20000007,Coffee Roastery Startup,Food,25000.0,2026-02-01,20000.0
+20000008,VR Experience App,Tech,40000.0,2026-05-01,15000.0
